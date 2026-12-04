@@ -1,9 +1,9 @@
+
 import pytest
 from selenium import webdriver
 from utils.logger import logger
 
-#add a custom command line option to select the browser
-
+# Add a custom command-line option to select the browser
 def pytest_addoption(parser):
     parser.addoption(
         "--browser",
@@ -11,17 +11,22 @@ def pytest_addoption(parser):
         default="chrome",
         help="Choose browser: chrome, firefox, or edge"
     )
-# Fixture to initialise and close the selected browser
+
+# Fixture to initialize and close the selected browser
 @pytest.fixture
 def driver(request):
-# Get the browser name from the command line, if no browser is specified chrome will be selected
+
+    # Get the browser name from the command line.
+    # If no browser is specified, Chrome will be selected.
     browser = request.config.getoption("--browser")
+
     driver = None
 
     try:
         # Log which browser is starting
         logger.info(f"Starting {browser} browser")
-        # Launch chrome browser
+
+        # Launch the selected browser
         if browser == "chrome":
             driver = webdriver.Chrome()
 
@@ -33,18 +38,20 @@ def driver(request):
 
         else:
             raise ValueError(f"Unsupported browser: {browser}")
-# maximize thebrowser window
+
+        # Maximize the browser window
         driver.maximize_window()
-        #provide the browser instance to the test
+
+        # Provide the browser instance to the test
         yield driver
 
     except Exception as e:
-        #log any browser or test execution exception
+        # Log browser or test execution exceptions
         logger.error(f"Browser error: {e}")
         raise
 
     finally:
-        # always close the browser after execution
+        # Always close the browser after execution
         if driver:
             driver.quit()
             logger.info(f"{browser} browser closed successfully")
@@ -64,3 +71,32 @@ def pytest_runtest_logreport(report):
         elif report.skipped:
             logger.warning(f"TEST SKIPPED: {report.nodeid}")
 
+# Capture a screenshot whenever a test fails
+@pytest.hookimpl(hookwrapper=True)
+def pytest_runtest_makereport(item, call):
+
+    # Execute the test and get its result
+    outcome = yield
+    report = outcome.get_result()
+
+    # Capture screenshots only when the test fails
+    if report.when == "call" and report.failed:
+
+        # Get the browser instance from the test
+        driver = item.funcargs.get("driver")
+
+        if driver:
+            # Create screenshots folder if it does not exist
+            import os
+            os.makedirs("reports/screenshots", exist_ok=True)
+
+            # Create screenshot filename using test name
+            screenshot_path = (
+                f"reports/screenshots/{item.name}_failed.png"
+            )
+
+            # Save the screenshot
+            driver.save_screenshot(screenshot_path)
+
+            # Log screenshot location
+            logger.info(f"Failure screenshot saved: {screenshot_path}")

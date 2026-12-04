@@ -187,3 +187,102 @@
 2026-12-02 00:42:18,954 - __name__ - INFO - Starting chrome browser
 2026-12-02 00:42:38,178 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_signout_button
 2026-12-02 00:42:41,521 - __name__ - INFO - chrome browser closed successfully
+2026-12-03 18:54:37,347 - __name__ - INFO - Starting chrome browser
+2026-12-03 18:54:47,368 - __name__ - INFO - Failure screenshot saved: reports/screenshots/test_screenshot_demo_failed.png
+2026-12-03 18:54:47,369 - __name__ - ERROR - TEST FAILED: tests/test_homepage.py::test_screenshot_demo
+2026-12-03 18:54:50,607 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:02:34,278 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:02:42,980 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_homepage_loads
+2026-12-04 17:02:46,286 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:02:46,315 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:02:48,991 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_homepage_title
+2026-12-04 17:02:51,696 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:02:51,700 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:02:54,678 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_login_button
+2026-12-04 17:02:57,462 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:02:57,466 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:03:06,920 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_signup_button
+2026-12-04 17:03:09,668 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:03:09,672 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:03:32,035 - __name__ - INFO - Failure screenshot saved: reports/screenshots/test_valid_login_failed.png
+2026-12-04 17:03:32,037 - __name__ - ERROR - TEST FAILED: tests/test_homepage.py::test_valid_login
+2026-12-04 17:03:35,776 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:03:35,783 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:03:45,690 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_invalid_login
+2026-12-04 17:03:48,381 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:03:48,385 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:03:51,815 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_homepage_menu_items
+2026-12-04 17:03:54,430 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:03:54,433 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:04:02,318 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_dobby_assistant
+2026-12-04 17:04:05,095 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:04:05,099 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:04:28,479 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_profile_icon_is_clickable
+2026-12-04 17:04:31,290 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:04:31,294 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:04:50,980 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_signout_button
+2026-12-04 17:04:53,824 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:10:04,146 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:10:13,589 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_valid_login
+2026-12-04 17:10:16,762 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:10:43,882 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:10:46,966 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_homepage_loads
+2026-12-04 17:10:49,895 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:10:49,900 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:10:52,404 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_homepage_title
+2026-12-04 17:10:55,106 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:10:55,111 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:10:57,907 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_login_button
+2026-12-04 17:11:00,460 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:11:00,464 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:11:07,763 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_signup_button
+2026-12-04 17:11:10,551 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:11:10,554 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:11:29,485 - __name__ - INFO - Failure screenshot saved: reports/screenshots/test_valid_login_failed.png
+2026-12-04 17:11:29,486 - __name__ - ERROR - TEST FAILED: tests/test_homepage.py::test_valid_login
+2026-12-04 17:11:32,711 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:11:32,718 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:11:39,352 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_invalid_login
+2026-12-04 17:11:42,202 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:11:42,206 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:11:45,262 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_homepage_menu_items
+2026-12-04 17:11:47,919 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:11:47,923 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:11:56,716 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_dobby_assistant
+2026-12-04 17:12:00,584 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:12:00,589 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:12:25,804 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_profile_icon_is_clickable
+2026-12-04 17:12:28,732 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:12:28,736 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:12:51,194 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_signout_button
+2026-12-04 17:12:53,976 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:26:33,377 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:26:36,275 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_homepage_loads
+2026-12-04 17:26:39,416 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:26:39,420 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:26:42,069 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_homepage_title
+2026-12-04 17:26:44,852 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:26:44,856 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:26:48,244 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_login_button
+2026-12-04 17:26:50,908 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:26:50,911 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:26:59,011 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_signup_button
+2026-12-04 17:27:01,911 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:27:01,915 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:27:11,496 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_valid_login
+2026-12-04 17:27:14,217 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:27:14,222 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:27:21,700 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_invalid_login
+2026-12-04 17:27:24,451 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:27:24,456 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:27:27,716 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_homepage_menu_items
+2026-12-04 17:27:30,543 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:27:30,548 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:27:38,541 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_dobby_assistant
+2026-12-04 17:27:41,281 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:27:41,285 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:28:04,877 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_profile_icon_is_clickable
+2026-12-04 17:28:07,826 - __name__ - INFO - chrome browser closed successfully
+2026-12-04 17:28:07,830 - __name__ - INFO - Starting chrome browser
+2026-12-04 17:28:27,151 - __name__ - INFO - TEST PASSED: tests/test_homepage.py::test_verify_signout_button
+2026-12-04 17:28:29,994 - __name__ - INFO - chrome browser closed successfully

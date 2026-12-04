@@ -44,10 +44,10 @@ def test_valid_login(driver):
     login_page.enter_email("dharshiniravi777@gmail.com")
     login_page.enter_password("Prems@10")
     login_page.click_login_button()
-    WebDriverWait(driver, 10).until(lambda d: "/sign-in/" in d.current_url)
+    WebDriverWait(driver, 10).until(lambda d: "/courses/" in d.current_url)
     print("Current URL:", driver.current_url)
     #WebDriverWait(driver, 10).until(lambda d: "/sign-in/" in d.current_url)
-    assert "/sign-in/" in driver.current_url
+    assert "/courses/" in driver.current_url
 
 def test_invalid_login(driver):
     login_page = LoginPage(driver)
@@ -127,7 +127,6 @@ def test_verify_signout_button(driver):
     WebDriverWait(driver,10).until(lambda d: "/courses/" in d.current_url)
     print("Signout URL:", driver.current_url)
     assert "/courses/" in driver.current_url
-
 
 
 
